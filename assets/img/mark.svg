@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Retoria</title>
+  <defs>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9F99D"/>
+      <stop offset="1" stop-color="#84CC16"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FECDD3"/>
+      <stop offset="1" stop-color="#FB7185"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6D5BF7"/>
+      <stop offset="1" stop-color="#9333EA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".3" cy=".15" r=".9">
+      <stop offset="0" stop-color="#fff" stop-opacity=".35"/>
+      <stop offset=".6" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Each card has a clean gap cut around the card in front of it, so the mark reads
+         crisply on any background (light, dark or coloured). -->
+    <mask id="cut-pink" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <rect width="64" height="64" fill="#fff"/>
+      <rect x="20" y="17" width="24" height="36" rx="7.5" fill="#000" stroke="#000" stroke-width="4.5"/>
+    </mask>
+    <mask id="cut-green" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <rect width="64" height="64" fill="#fff"/>
+      <rect x="20" y="17" width="24" height="36" rx="7.5" fill="#000" stroke="#000" stroke-width="4.5"/>
+      <rect x="20" y="11" width="24" height="36" rx="7.5" fill="#000" stroke="#000" stroke-width="4.5" transform="rotate(22 32 56)"/>
+    </mask>
+  </defs>
+
+  <g mask="url(#cut-green)">
+    <rect x="20" y="11" width="24" height="36" rx="7.5" fill="url(#green)" transform="rotate(-22 32 56)"/>
+  </g>
+  <g mask="url(#cut-pink)">
+    <rect x="20" y="11" width="24" height="36" rx="7.5" fill="url(#pink)" transform="rotate(22 32 56)"/>
+  </g>
+  <rect x="20" y="17" width="24" height="36" rx="7.5" fill="url(#purple)"/>
+  <rect x="20" y="17" width="24" height="36" rx="7.5" fill="url(#glow)"/>
+</svg>
