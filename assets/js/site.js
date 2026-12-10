@@ -3,8 +3,8 @@
 // ---- Edit these in one place ------------------------------------------------
 const CONFIG = {
   email: 'hello@retoria.app', // placeholder contact address
-  appStore: '', // e.g. 'https://apps.apple.com/app/id…' — empty keeps the badge as a placeholder
-  googlePlay: '', // e.g. 'https://play.google.com/store/apps/details?id=com.retoria.app'
+  appStore: '', // e.g. 'https://apps.apple.com/app/id…' — empty shows the badge as "Coming soon"
+  googlePlay: 'https://play.google.com/store/apps/details?id=app.retoria.com',
 };
 // -----------------------------------------------------------------------------
 
@@ -22,13 +22,18 @@ function fillEmails(scope = document) {
 fillEmails();
 $$('[data-store]').forEach((el) => {
   const url = CONFIG[el.dataset.store];
+  const small = $('small', el);
   if (url) {
+    if (el.dataset.store === 'appStore') small.textContent = 'Download on the';
     el.href = url;
     el.target = '_blank';
     el.rel = 'noopener';
   } else {
-    el.addEventListener('click', (e) => e.preventDefault());
-    el.setAttribute('aria-label', `${el.textContent.trim().replace(/\s+/g, ' ')} (coming soon)`);
+    // not out yet: says "Coming soon" and goes nowhere
+    small.textContent = 'Coming soon';
+    el.classList.add('soon');
+    el.removeAttribute('href');
+    el.setAttribute('aria-disabled', 'true');
   }
 });
 $$('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()));

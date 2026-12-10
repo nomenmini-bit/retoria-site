@@ -144,6 +144,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .store svg { width: 26px; height: 26px; flex: none; }
 .store small { display: block; font-size: 11px; font-weight: 600; opacity: .7; line-height: 1.1; letter-spacing: .02em; }
 .store b { display: block; font-size: 18px; font-weight: 700; line-height: 1.15; letter-spacing: -.01em; }
+.store.soon { opacity: .55; cursor: default; box-shadow: none; }
+.store.soon:hover { transform: none; }
 .stores { display: flex; flex-wrap: wrap; gap: 14px; }
 
 .chip {
