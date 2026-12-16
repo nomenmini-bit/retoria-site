@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://retoria.app/sitemap.xml

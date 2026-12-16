@@ -20,17 +20,18 @@ function fillEmails(scope = document) {
   });
 }
 fillEmails();
+const tr = document.documentElement.lang === 'tr';
 $$('[data-store]').forEach((el) => {
   const url = CONFIG[el.dataset.store];
   const small = $('small', el);
   if (url) {
-    if (el.dataset.store === 'appStore') small.textContent = 'Download on the';
+    if (el.dataset.store === 'appStore') small.textContent = tr ? 'İndir:' : 'Download on the';
     el.href = url;
     el.target = '_blank';
     el.rel = 'noopener';
   } else {
     // not out yet: says "Coming soon" and goes nowhere
-    small.textContent = 'Coming soon';
+    small.textContent = tr ? 'Yakında' : 'Coming soon';
     el.classList.add('soon');
     el.removeAttribute('href');
     el.setAttribute('aria-disabled', 'true');

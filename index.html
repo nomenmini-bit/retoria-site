@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Retoria — Learn English words you'll actually use</title>
-  <meta name="description" content="Retoria is a beautiful English vocabulary app: rich word cards, topics and levels, five word games, short scenes from classic books, and progress that sticks.">
+  <title>Retoria: English Vocabulary App with Games and Classic Books</title>
+  <meta name="description" content="Learn English vocabulary from A1 to C2 with rich word cards, five word games and short scenes from classic books. Free to start, no ads.">
+  <link rel="canonical" href="https://retoria.app/">
+  <link rel="alternate" hreflang="en" href="https://retoria.app/">
+  <link rel="alternate" hreflang="tr" href="https://retoria.app/tr/">
+  <link rel="alternate" hreflang="x-default" href="https://retoria.app/">
   <meta name="theme-color" content="#F8F7F4">
   <script>
     // Light by default; dark only if the visitor picked it with the toggle.
@@ -13,11 +17,28 @@
   <meta property="og:title" content="Retoria — Learn English words you'll actually use">
   <meta property="og:description" content="Rich word cards, five word games and short scenes from classic books. Make new words stick, day by day.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Retoria">
+  <meta property="og:url" content="https://retoria.app/">
+  <meta property="og:image" content="https://retoria.app/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"Organization","@id":"https://retoria.app/#org","name":"Retoria","url":"https://retoria.app/","logo":"https://retoria.app/favicon-192.png","email":"hello@retoria.app"},
+    {"@type":"WebSite","name":"Retoria","url":"https://retoria.app/","publisher":{"@id":"https://retoria.app/#org"}},
+    {"@type":"MobileApplication","name":"Retoria","description":"English vocabulary app with word cards, five games and short scenes from classic books.","operatingSystem":"Android","applicationCategory":"EducationalApplication","url":"https://retoria.app/","installUrl":"https://play.google.com/store/apps/details?id=app.retoria.com","image":"https://retoria.app/favicon-192.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://retoria.app/#org"}}
+  ]}
+  </script>
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/words.css">
 </head>
 <body>
   <!-- icon sprite (lucide-style strokes) -->
@@ -62,6 +83,7 @@
           <a href="#features">Features</a>
           <a href="#tour">Tour</a>
           <a href="#library">Library</a>
+          <a href="/words/">Word lists</a>
           <a href="#faq">FAQ</a>
         </nav>
         <div class="nav-right">
@@ -84,7 +106,7 @@
 
       <div class="wrap hero-grid">
         <div>
-          <span class="eyebrow reveal" style="color:var(--indigo-500)"><span class="dot"></span>English vocabulary, beautifully done</span>
+          <span class="eyebrow reveal" style="color:var(--indigo-500)"><span class="dot"></span>The English vocabulary app</span>
           <h1 class="display split" style="margin-top:22px">Hello,<br><span class="accent-violet">word lover.</span></h1>
           <p class="lead reveal" style="--d:.35s">Rich word cards, five games and short scenes from the classics. Learn words you'll actually use — and make them stick.</p>
           <div class="stores reveal" id="get" style="--d:.5s">
@@ -316,12 +338,12 @@
           <p class="lead reveal" style="--d:.2s">Short, one-screen scenes from great books — with the words worth learning already marked for you.</p>
         </div>
         <div class="shelf">
-          <div class="book reveal" style="background:linear-gradient(160deg,#FB7185,#9F1239)"><span class="orn"></span><small>Romance · 1813</small><b>Pride and Prejudice</b><span class="au">Jane Austen</span></div>
-          <div class="book reveal" style="--d:.06s;background:linear-gradient(160deg,#475569,#0F172A)"><span class="orn"></span><small>Mystery · 1892</small><b>The Adventures of Sherlock Holmes</b><span class="au">Arthur Conan Doyle</span></div>
-          <div class="book reveal" style="--d:.12s;background:linear-gradient(160deg,#34D399,#065F46)"><span class="orn"></span><small>Gothic · 1818</small><b>Frankenstein</b><span class="au">Mary Shelley</span></div>
-          <div class="book reveal" style="--d:.18s;background:linear-gradient(160deg,#A78BFA,#4C1D95)"><span class="orn"></span><small>Drama · 1847</small><b>Jane Eyre</b><span class="au">Charlotte Brontë</span></div>
-          <div class="book reveal" style="--d:.24s;background:linear-gradient(160deg,#38BDF8,#1E3A8A)"><span class="orn"></span><small>Sci-fi · 1895</small><b>The Time Machine</b><span class="au">H. G. Wells</span></div>
-          <div class="book reveal" style="--d:.3s;background:linear-gradient(160deg,#FBBF24,#9A3412)"><span class="orn"></span><small>Adventure · 1883</small><b>Treasure Island</b><span class="au">Robert Louis Stevenson</span></div>
+          <a href="/books/pride-and-prejudice" class="book reveal" style="background:linear-gradient(160deg,#FB7185,#9F1239)"><span class="orn"></span><small>Romance · 1813</small><b>Pride and Prejudice</b><span class="au">Jane Austen</span></a>
+          <a href="/books/adventures-of-sherlock-holmes" class="book reveal" style="--d:.06s;background:linear-gradient(160deg,#475569,#0F172A)"><span class="orn"></span><small>Mystery · 1892</small><b>The Adventures of Sherlock Holmes</b><span class="au">Arthur Conan Doyle</span></a>
+          <a href="/books/frankenstein" class="book reveal" style="--d:.12s;background:linear-gradient(160deg,#34D399,#065F46)"><span class="orn"></span><small>Gothic · 1818</small><b>Frankenstein</b><span class="au">Mary Shelley</span></a>
+          <a href="/books/jane-eyre" class="book reveal" style="--d:.18s;background:linear-gradient(160deg,#A78BFA,#4C1D95)"><span class="orn"></span><small>Drama · 1847</small><b>Jane Eyre</b><span class="au">Charlotte Brontë</span></a>
+          <a href="/books/the-time-machine" class="book reveal" style="--d:.24s;background:linear-gradient(160deg,#38BDF8,#1E3A8A)"><span class="orn"></span><small>Sci-fi · 1895</small><b>The Time Machine</b><span class="au">H. G. Wells</span></a>
+          <a href="/books/treasure-island" class="book reveal" style="--d:.3s;background:linear-gradient(160deg,#FBBF24,#9A3412)"><span class="orn"></span><small>Adventure · 1883</small><b>Treasure Island</b><span class="au">Robert Louis Stevenson</span></a>
         </div>
       </div>
     </section>
@@ -330,11 +352,23 @@
     <section class="sec" style="padding-top:0">
       <div class="wrap">
         <div class="numbers">
-          <div class="num reveal"><b class="accent-indigo" data-count="900" data-suffix="+">0</b><span>hand-picked words</span></div>
-          <div class="num reveal" style="--d:.08s"><b class="accent-emerald" data-count="17">0</b><span>topics to explore</span></div>
-          <div class="num reveal" style="--d:.16s"><b class="accent-rose" data-count="6">0</b><span>classic books</span></div>
-          <div class="num reveal" style="--d:.24s"><b class="accent-amber" data-count="5">0</b><span>word games</span></div>
+          <div class="num reveal"><b class="accent-indigo" data-count="1900" data-suffix="+">1900+</b><span>hand-picked words</span></div>
+          <div class="num reveal" style="--d:.08s"><b class="accent-emerald" data-count="17">17</b><span>topics to explore</span></div>
+          <div class="num reveal" style="--d:.16s"><b class="accent-rose" data-count="7">7</b><span>classic books</span></div>
+          <div class="num reveal" style="--d:.24s"><b class="accent-amber" data-count="5">5</b><span>word games</span></div>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ WORD LISTS ============ -->
+    <section class="sec" id="lists" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="h2 split">Free English<br><span class="accent-indigo">word lists.</span></h2>
+          <p class="lead reveal" style="--d:.2s">Browse words by level or topic, each with its pronunciation, meaning and an example. No account needed.</p>
+        </div>
+        <ul class="tags"><li><a href="/words/a1">A1 beginner</a></li><li><a href="/words/a2">A2 elementary</a></li><li><a href="/words/b1">B1 intermediate</a></li><li><a href="/words/b2">B2 upper intermediate</a></li><li><a href="/words/c1">C1 advanced</a></li><li><a href="/words/c2">C2 proficient</a></li></ul>
+        <ul class="tags" style="margin-top:14px"><li><a href="/words/everyday">Everyday</a></li><li><a href="/words/communication">Communication</a></li><li><a href="/words/emotions">Emotion</a></li><li><a href="/words/travel">Travel</a></li><li><a href="/words/food">Food and Drink</a></li><li><a href="/words/animals">Animal</a></li><li><a href="/words/nature">Nature</a></li><li><a href="/words/sports">Sports</a></li><li><a href="/words/music">Music</a></li><li><a href="/words/art">Art</a></li><li><a href="/words/literature">Literature</a></li><li><a href="/words/history">History</a></li><li><a href="/words/philosophy">Philosophy</a></li><li><a href="/words/science">Science</a></li><li><a href="/words/technology">Technology</a></li><li><a href="/words/business">Business</a></li><li><a href="/words/academic">Academic</a></li></ul>
       </div>
     </section>
 
@@ -414,7 +448,7 @@
         </div>
         <div>
           <h5>Product</h5>
-          <ul><li><a href="./#features">Features</a></li><li><a href="./#tour">Tour</a></li><li><a href="./#library">Library</a></li><li><a href="./#faq">FAQ</a></li></ul>
+          <ul><li><a href="./#features">Features</a></li><li><a href="./#tour">Tour</a></li><li><a href="./#library">Library</a></li><li><a href="/words/">Word lists</a></li><li><a href="/books/">Book vocabulary</a></li><li><a href="./#faq">FAQ</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li></ul>
         </div>
         <div>
           <h5>Legal</h5>
